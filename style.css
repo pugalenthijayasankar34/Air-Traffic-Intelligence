@@ -1,0 +1,294 @@
+
+/* ==========================================
+   AIR TRAFFIC INTELLIGENCE
+   Premium Aviation Dashboard UI/UX
+========================================== */
+
+:root {
+    --navy: #111b3d;
+    --navy-light: #1d2c60;
+    --blue: #3155d9;
+    --royal: #4545c5;
+    --purple: #7763e8;
+    --lavender: #eeeaff;
+    --sky: #e4f1ff;
+    --white: #ffffff;
+    --text: #26365c;
+    --muted: #71809e;
+    --border: #d5ddf8;
+}
+
+/* ===== WEBSITE BACKGROUND ===== */
+
+.stApp {
+    background: linear-gradient(
+        120deg,
+        #eee8ff 0%,
+        #e9edff 45%,
+        #dff1ff 100%
+    );
+    color: var(--text);
+    font-family: "Segoe UI", sans-serif;
+}
+
+.main .block-container {
+    max-width: 100%;
+    padding: 2rem 2.8rem;
+}
+
+/* ===== TOP HEADER ===== */
+
+header[data-testid="stHeader"] {
+    background: rgba(117, 119, 129, 0.95);
+}
+
+[data-testid="stToolbar"] {
+    background: transparent;
+}
+
+/* ===== SIDEBAR ===== */
+
+section[data-testid="stSidebar"] {
+    background: linear-gradient(
+        180deg,
+        #11182f 0%,
+        #171f4b 55%,
+        #302d79 100%
+    );
+    border-right: 1px solid #303c7c;
+}
+
+section[data-testid="stSidebar"] h1,
+section[data-testid="stSidebar"] h2,
+section[data-testid="stSidebar"] h3,
+section[data-testid="stSidebar"] p,
+section[data-testid="stSidebar"] label,
+section[data-testid="stSidebar"] span {
+    color: #f5f7ff;
+}
+
+/* ===== SIDEBAR RADIO NAVIGATION ===== */
+
+section[data-testid="stSidebar"] [data-testid="stRadio"] label {
+    color: #eef2ff !important;
+    font-weight: 600;
+}
+
+section[data-testid="stSidebar"] [data-testid="stRadio"] label:hover {
+    background: rgba(112, 119, 255, 0.18);
+    border-radius: 10px;
+}
+
+/* ===== MAIN TITLES ===== */
+
+h1 {
+    color: #17285f !important;
+    font-size: 2.5rem !important;
+    font-weight: 800 !important;
+    letter-spacing: -1px;
+}
+
+h2 {
+    color: #4640bd !important;
+    font-size: 1.8rem !important;
+    font-weight: 750 !important;
+}
+
+h3 {
+    color: #3155c9 !important;
+    font-weight: 700 !important;
+}
+
+/* ===== NORMAL TEXT ===== */
+
+.stApp p,
+.stApp .stMarkdown,
+.stApp [data-testid="stCaptionContainer"] {
+    color: #52617f;
+}
+
+/* ===== FILTER LABELS ===== */
+
+.stApp [data-testid="stSelectbox"] label,
+.stApp [data-testid="stMultiSelect"] label,
+.stApp [data-testid="stTextInput"] label,
+.stApp [data-testid="stNumberInput"] label,
+.stApp [data-testid="stDateInput"] label {
+    color: #344674 !important;
+    font-weight: 650 !important;
+}
+
+/* ===== SELECT BOX ===== */
+
+[data-baseweb="select"] > div {
+    background: #171923 !important;
+    border: 1px solid #454b65 !important;
+    border-radius: 11px !important;
+    min-height: 44px;
+}
+
+[data-baseweb="select"] span {
+    color: #ffffff !important;
+}
+
+.stTextInput input,
+.stNumberInput input,
+.stDateInput input,
+.stTextArea textarea {
+    background: #ffffff !important;
+    color: #26365c !important;
+    border: 1px solid #c7d3f5 !important;
+    border-radius: 11px !important;
+}
+
+/* ===== KPI METRIC CARDS ===== */
+
+[data-testid="stMetric"] {
+    background: linear-gradient(
+        135deg,
+        #ffffff 0%,
+        #e8efff 100%
+    );
+    padding: 22px 20px;
+    border: 1px solid #cbd7fa;
+    border-radius: 20px;
+    box-shadow: 0 8px 24px rgba(66, 76, 180, 0.10);
+    transition: all 0.3s ease;
+}
+
+[data-testid="stMetric"]:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 14px 30px rgba(66, 76, 180, 0.17);
+}
+
+[data-testid="stMetricLabel"] {
+    color: #5b6b89 !important;
+    font-weight: 600 !important;
+}
+
+[data-testid="stMetricValue"] {
+    color: #4540c5 !important;
+    font-size: 2rem !important;
+    font-weight: 800 !important;
+}
+
+/* ===== GENERAL CARDS ===== */
+
+div[data-testid="stVerticalBlockBorderWrapper"] {
+    background: rgba(255,255,255,0.78);
+    border: 1px solid #d0dafa;
+    border-radius: 18px;
+    box-shadow: 0 6px 20px rgba(63, 78, 170, 0.08);
+}
+
+/* ===== BUTTONS ===== */
+
+.stButton > button {
+    background: linear-gradient(
+        100deg,
+        #3155d9,
+        #7763e8
+    );
+    color: white !important;
+    border: none;
+    border-radius: 11px;
+    padding: 10px 22px;
+    font-weight: 700;
+    transition: 0.3s ease;
+}
+
+.stButton > button:hover {
+    background: linear-gradient(
+        100deg,
+        #263fae,
+        #5944ce
+    );
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(68, 72, 190, 0.25);
+}
+
+/* ===== TABS ===== */
+
+.stTabs [data-baseweb="tab-list"] {
+    gap: 14px;
+}
+
+.stTabs [data-baseweb="tab"] {
+    color: #52618c;
+    font-weight: 650;
+}
+
+.stTabs [aria-selected="true"] {
+    color: #4540c5 !important;
+    border-bottom: 3px solid #4540c5 !important;
+}
+
+/* ===== DATA TABLE ===== */
+
+[data-testid="stDataFrame"] {
+    background: white;
+    border: 1px solid #d0daf5;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+/* ===== EXPANDER ===== */
+
+[data-testid="stExpander"] {
+    background: rgba(255,255,255,0.8);
+    border: 1px solid #d0daf5;
+    border-radius: 14px;
+}
+
+/* ===== ALERTS ===== */
+
+.stAlert {
+    border-radius: 13px;
+}
+
+/* ===== DOWNLOAD BUTTON ===== */
+
+.stDownloadButton > button {
+    background: linear-gradient(100deg, #087fae, #3155d9);
+    color: white !important;
+    border: none;
+    border-radius: 11px;
+    font-weight: 700;
+}
+
+/* ===== CHART CONTAINERS ===== */
+
+[data-testid="stPlotlyChart"],
+[data-testid="stImage"] {
+    background: rgba(255,255,255,0.78);
+    border: 1px solid #d5def8;
+    border-radius: 17px;
+    padding: 8px;
+}
+
+/* ===== DIVIDER ===== */
+
+hr {
+    border-color: #d1dafa;
+}
+
+/* ===== SCROLLBAR ===== */
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(#3155d9, #9b7bea);
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #e9edff;
+}
+
+/* ===== FOOTER ===== */
+
+footer {
+    visibility: hidden;
+}

@@ -1,0 +1,4 @@
+Model,MAE,MSE,RMSE,R2 Score
+Linear Regression,30.8,4290.35,65.5,0.0126
+Random Forest,30.39,4289.19,65.49,0.0129
+Mean Baseline,31.39,4345.34,65.92,-0.0
